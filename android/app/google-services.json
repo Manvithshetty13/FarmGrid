@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "694271280769",
+    "project_id": "farmgrid-8b6e2",
+    "storage_bucket": "farmgrid-8b6e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:694271280769:android:1b59a1a3cf59b375272f80",
+        "android_client_info": {
+          "package_name": "com.example.farm_grid"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "694271280769-p37cnoe9gub3vserrbckpg9ml7cjhmeo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.farm_grid",
+            "certificate_hash": "bd8cfa1b32f82d2f648e25738edc118d92666a1a"
+          }
+        },
+        {
+          "client_id": "694271280769-rm9biubml5dr1dff193072dn80gdisth.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAb3jtnE361F4nWqiyXvoZGTlAvG-EjHpc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "694271280769-rm9biubml5dr1dff193072dn80gdisth.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
